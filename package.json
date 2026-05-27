@@ -1,0 +1,28 @@
+{
+  "name": "nodejs",
+  "version": "1.0.0",
+  "description": "Program for create folder and file songs whit nodeJs",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "test": "node --test",
+    "test:coverage": "node --test --experimental-test-coverage"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/almarufh/Koda-B8-node1.git"
+  },
+  "keywords": [
+    "nodeJs"
+  ],
+  "author": "almarufh",
+  "license": "MIT",
+  "type": "module",
+  "bugs": {
+    "url": "https://github.com/almarufh/Koda-B8-node1/issues"
+  },
+  "homepage": "https://github.com/almarufh/Koda-B8-node1#readme",
+  "dependencies": {
+    "@types/node": "^25.9.1"
+  }
+}
