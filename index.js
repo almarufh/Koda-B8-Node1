@@ -1,4 +1,5 @@
 import fs from "node:fs";
+import {createFolder} from "./services/createFolder.js"
 
 const songs = [
   {
@@ -34,20 +35,5 @@ const songs = [
   }
 ];
 
-songs.forEach((item) => {
-  console.log(`Create folder for : ${item.band}`);
-  
-  if (!fs.existsSync(item.band)) {
-    fs.mkdirSync(item.band);
-  }
-
-  item.songs.forEach((songName) => { 
-    fs.writeFile(`./${item.band}/${songName}`, item.band, "utf8", (err) => {
-      if (err) {
-        console.error(`Failled!!! create file ${songName}:`, err);
-        return;
-      }
-      console.log(`Success create file: ${songName} di folder ${item.band}`);
-    });
-  });
-});
+const response = createFolder(songs, fs);
+console.log(response)
